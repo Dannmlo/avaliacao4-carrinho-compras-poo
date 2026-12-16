@@ -41,7 +41,7 @@ Também é compatível com padrões anteriores a partir do C++11 (`-std=c++11`).
 ### Via compilador online (ex.: OnlineGDB)
 
 1. Cole o conteúdo de `main.cpp` no editor.
-2. Selecione o padrão **C++17** (ou superior) nas configurações da linguagem.
+2. Selecione o padrão **C++** (ou superior) nas configurações da linguagem.
 3. Clique em **Run** e interaja pelo menu no console.
 
 ## Resumo das Funcionalidades do Menu
